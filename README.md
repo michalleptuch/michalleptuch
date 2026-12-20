@@ -27,10 +27,10 @@
 <image src="https://github.com/michalleptuch/fluent-emoji-gallery/raw/main/images/StoreTile.png" width=56/></a>
 <a href="https://github.com/michalleptuch/ink-workspace" alt="Ink Workspace">
 <image src="https://github.com/michalleptuch/ink-workspace/raw/main/images/StoreTile.png" width=56/></a>
-<a href="https://github.com/michalleptuch/input-switcher" alt="Input Switcher">
-<image src="https://github.com/michalleptuch/input-switcher/raw/main/images/StoreTile.png" width=56/></a>
-<a href="https://github.com/michalleptuch/battery-flyout" alt="Battery Flyout">
-<image src="https://github.com/michalleptuch/battery-flyout/raw/main/images/StoreTile.png" width=56/></a>
+<a href="https://github.com/michalleptuch/InputSwitcher" alt="Input Switcher">
+<image src="https://github.com/michalleptuch/InputSwitcher/raw/main/images/StoreTile.png" width=56/></a>
+<a href="https://github.com/michalleptuch/BatteryFlyout" alt="Battery Flyout">
+<image src="https://github.com/michalleptuch/BatteryFlyout/raw/main/images/StoreTile.png" width=56/></a>
 <a href="https://github.com/michalleptuch/soundshift" alt="SoundShift">
 <image src="https://github.com/michalleptuch/soundshift/raw/main/images/StoreTile.png" width=56/></a>
 <a href="https://github.com/michalleptuch/media-flyout" alt="Media Flyout">
