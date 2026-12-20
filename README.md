@@ -39,3 +39,5 @@
 <image src="https://store-images.s-microsoft.com/image/apps.16617.14565777777550263.eec22724-04b8-4632-afaa-a8db3d49bac1.04529260-ca79-4fb4-b35e-71768ad4f0b1" width=56/></a>
 <a href="https://github.com/michalleptuch/aurora-wallpaper" alt="Aurora Wallpaper">
 <image src="https://github.com/michalleptuch/aurora-wallpaper/raw/main/images/StoreTile.png" width=56/></a>
+<a href="https://github.com/michalleptuch/TaskbarAnywhere" alt="Taskbar Anywhere">
+<image src="https://github.com/michalleptuch/TaskbarAnywhere/raw/main/images/StoreTile.png" width=56/></a>
